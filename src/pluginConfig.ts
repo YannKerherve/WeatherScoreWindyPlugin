@@ -9,7 +9,7 @@ export default {
     author: 'Yann Kerhervé - ENSM',
     repository: '',
     desktopUI: 'embedded',
-    mobileUI: 'embedded',
+    mobileUI: 'small',
     desktopWidth: 340,
     className: 'wscore',
 } satisfies ExternalPluginConfig;
